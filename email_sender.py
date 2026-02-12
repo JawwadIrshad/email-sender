@@ -8,10 +8,6 @@ from dotenv import load_dotenv
 import os
 from datetime import datetime
 
-# =========================
-# CONFIG
-# =========================
-
 load_dotenv()
 
 GMAIL_EMAIL = os.getenv("GMAIL_EMAIL")
